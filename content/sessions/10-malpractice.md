@@ -9,7 +9,7 @@ separator: ""
 title: ""
 affiliation: "Rauschenberg Residency, ZKM | Hertzlab"
 event_date: "10.12.26"
-upnext: true
+upnext: false
 tags: []
 photos: []
 ---
